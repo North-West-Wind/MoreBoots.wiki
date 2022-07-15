@@ -1,106 +1,102 @@
 There are two big categories: Regular and Super Feet. The most significant difference is that the regular ones always end with the word "Boots"; Super Feet doesn't complete with "Boots" except for Wool Socks. All Boots with their respective rarities will be in the list below.
 
-Avian
-Awakened Bahamut
-Bahamut's
-Baseball
-Bat
-Bionic Beetle
-Blaze
-Bolter
-Bomber
-Bone
-Bug
-Cactus
-Cindering
 Cosmic Fire
-Downwarp
 Electricity
-Ender
-Ender Dragon
-Explosive
-Floatie
-Fluttering
-Flying
-Glass
-Gliding
-Glowstone
-Hopper
-Ice
-Incinerating
-Jolt
-KA
-Lapis
-Lava
-Lava Sponge
-Lightning
-Lightup
-Loki
-Machine Bow
-Magma
-Meerkat
-Metal
-Mighty
-Milk
-Miner
-Mushroom
-Music
-Nature Fairy
-Obsidian
-Odd1sOut
-Plumber
-Power
-Prismarine
-Quartz
-Rainbow Socks
-Redstone
-Runner
-Salamander
-Sand
-Skating
-Slime
-Slippery
-Socks
-Soul
-Speedster
-Spider
-Sponge
-Storage
-Strider
-Super Avian
-Super Bounce
-Super Feet
-Super Socks
-Tanooki
-Turtle
-Upwarp
-Vanishing
-Viscous
-Warrior Queen
-Water
-Water Ninja
-Windy
-Wither
-Woodpecker
 
-(sorted soon)
 
 Common:
-
+Sand
+Skating
+Redstone
+Quartz
+Prismarine
+Socks
+Slime
+Spider
+Storage
+Sponge
+Music
+Obsidian
+Milk
+Magma
+Mushroom
+Lapis
+Hopper
+Ice
+Glowstone
+Cactus
+Glass
+Bone
+Explosive
 
 Uncommon:
-
+Water
+Turtle
+Viscous
+Lava
+Slippery
+Strider
+Soul
+Miner
+Metal
+Machine Bow
+Plumber
+Lightup
+Lightning
+Lava Sponge
+KA
+Baseball
+Cindering
+Fluttering
+Ender
+Bat
+Blaze
+Bolter
 
 Rare:
-
+Windy
+Water Ninja
+Vanishing
+Upwarp
+Tanooki
+Speedster
+Runner
+Power
+Nature Fairy
+Meerkat
+Loki
+Downwarp
+Incinerating
+Gliding
+Floatie
+Bug
+Cosmic Fire
+Electricity
 
 Epic:
-
+Woodpecker
+Wither
+Super Bounce
+Rainbow Socks
+Salamander
+Odd1sOut
+Mighty
+Jolt
+Gliding
+Avian
 
 Legendary:
-
+Super Socks
+Super Avian
+Flying
+Bahamut's
+Awakened Bahamut
+Ender Dragon
+Bomber
 
 Heroic:
-
+Warrior Queen
+Super Feet
 
 Bionic:
+Bionic Beetle
